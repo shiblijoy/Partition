@@ -52,7 +52,7 @@ export const BN: Record<string, string> = {
 
   // Home
   "Hi, {name}": "স্বাগতম, {name}",
-  "My approved savings": "আমার অনুমোদিত সঞ্চয়",
+  "My deposit": "আমার জমা",
   "{paid} of {owed} months approved · since {month}": "{owed} মাসের মধ্যে {paid} মাস অনুমোদিত · {month} থেকে",
   "Profit share": "লাভের অংশ",
   "Cost share": "খরচের অংশ",
