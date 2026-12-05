@@ -62,7 +62,7 @@ export default async function MemberHome() {
 
       <div className="flex flex-col gap-3.5 rounded-[20px] bg-brand p-5 text-white">
         <div className="flex flex-col gap-1">
-          <div className="text-[13px] text-brand-soft">{t("My approved savings")}</div>
+          <div className="text-[13px] text-brand-soft">{t("My deposit")}</div>
           <div className="text-[34px] font-extrabold tracking-tight">{$(position.deposits)}</div>
           <div className="text-[13px] text-brand-soft">
             {t("{paid} of {owed} months approved · since {month}", { paid: ledger.monthsPaid, owed: ledger.monthsOwed, month: monthName(ledger.firstMonth, lang) })}
